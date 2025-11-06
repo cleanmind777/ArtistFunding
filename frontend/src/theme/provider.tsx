@@ -1,14 +1,25 @@
 import React, { createContext, useContext, useMemo } from 'react';
-import { colors, typography, spacing, radius, shadows, Theme } from './tokens';
+import { colors as rawColors, typography, spacing, radius, shadows, Theme } from './tokens';
 
-type ThemeContextValue = Theme;
+type ResolvedColors = Omit<Theme['colors'], 'border'> & {
+  border: string;
+};
+
+type ThemeContextValue = Omit<Theme, 'colors'> & {
+  colors: ResolvedColors;
+};
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
 
 export const ThemeProvider: React.FC<React.PropsWithChildren> = ({ children }) => {
   const value = useMemo<ThemeContextValue>(() => {
+    const resolvedColors: ResolvedColors = {
+      ...rawColors,
+      border: rawColors.border.light, // Resolve border to a string value
+    };
+    
     return {
-      colors,
+      colors: resolvedColors,
       typography,
       spacing,
       radius,
