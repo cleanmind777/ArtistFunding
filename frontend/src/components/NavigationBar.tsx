@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, Pressable } from 'react-native';
 import { useTheme } from '@theme/provider';
-import Icon from './Icon';
+import Icon from '../assets/Icon';
 
 type Props = {
   title?: string;
@@ -16,7 +16,7 @@ export default function NavigationBar({ title, onBack, right }: Props) {
       <View style={{ width: 40 }}>
         {onBack && (
           <Pressable onPress={onBack}>
-            <Icon name={"<"} size={18} color={colors.text} />
+            <Icon name="chevron-left" size={24} color={colors.font.primaryDark} />
           </Pressable>
         )}
       </View>
