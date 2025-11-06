@@ -32,6 +32,13 @@ export const colors = {
     dark: '#8C8C8C',
     light: '#E5E5EA'
   },
+  // Font/Text colors
+  font: {
+    primaryDark: '#1C1C1E', // Dark text for light backgrounds
+    primaryLight: '#F2F2F7', // Light text for dark backgrounds
+    mutedDark: '#6B6B6B', // Muted text for light backgrounds
+    mutedLight: '#A1A1AA', // Muted text for dark backgrounds
+  },
   background: '#FFFFFF',
   surface: '#F7F7F8',
   primary: '#2C6BED',
