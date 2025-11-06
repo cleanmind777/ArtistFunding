@@ -1,7 +1,8 @@
+import React from 'react';
 import { colors } from "@src/theme/tokens";
 
-export const PlaceholderIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const PlaceholderIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10101" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <path fillRule="evenodd" clipRule="evenodd" d="M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23Z" fill={color} />
         </mask>
@@ -11,8 +12,8 @@ export const PlaceholderIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ImageIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ImageIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10115" maskUnits="userSpaceOnUse" x="0" y="2" width="25" height="21">
             <path d="M8.59717 8.71638C8.59717 10.0971 7.52265 11.2164 6.19717 11.2164C4.87169 11.2164 3.79717 10.0971 3.79717 8.71638C3.79717 7.33567 4.87169 6.21638 6.19717 6.21638C7.52265 6.21638 8.59717 7.33567 8.59717 8.71638Z" fill={color} />
             <path fill-rule="evenodd" clip-rule="evenodd" d="M0.000488281 4.50027C0.000488281 3.11956 1.07501 2.00027 2.40049 2.00027H21.6005C22.926 2.00027 24.0005 3.11956 24.0005 4.50027V19.5002C24.0005 20.881 22.926 22.0002 21.6005 22.0002H20.0163C20.011 22.0003 20.0058 22.0003 20.0005 22.0003H2.94747C2.94295 22.0003 2.93843 22.0003 2.93391 22.0002H2.40049C1.07501 22.0002 0.000488281 20.881 0.000488281 19.5002V4.50027ZM2.40049 3.87527H21.6005C21.9319 3.87527 22.2005 4.15509 22.2005 4.50027V12.2904L16.9862 7.0003L8.11509 16.0003L5.50191 13.3491L1.80049 17.1043V4.50027C1.80049 4.15509 2.06912 3.87527 2.40049 3.87527Z" fill={color} />
@@ -23,8 +24,8 @@ export const ImageIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const PlayIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const PlayIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10116" maskUnits="userSpaceOnUse" x="4" y="0" width="20" height="24">
             <path d="M22.9121 10.0625C24.3626 10.9959 24.3626 13.0041 22.9121 13.9375L7.92259 23.5838C6.26018 24.6536 4 23.5372 4 21.6463L4 2.35373C4 0.462798 6.26018 -0.653575 7.92259 0.416243L22.9121 10.0625Z" fill="#D9D9D9" />
         </mask>
@@ -34,8 +35,8 @@ export const PlayIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const HamburgerMenuIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const HamburgerMenuIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10108" maskUnits="userSpaceOnUse" x="2" y="3" width="20" height="18">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M2 4.5C2 4.10218 2.15051 3.72064 2.41842 3.43934C2.68633 3.15804 3.04969 3 3.42857 3H20.5714C20.9503 3 21.3137 3.15804 21.5816 3.43934C21.8495 3.72064 22 4.10218 22 4.5C22 4.89782 21.8495 5.27936 21.5816 5.56066C21.3137 5.84196 20.9503 6 20.5714 6H3.42857C3.04969 6 2.68633 5.84196 2.41842 5.56066C2.15051 5.27936 2 4.89782 2 4.5ZM2 12C2 11.6022 2.15051 11.2206 2.41842 10.9393C2.68633 10.658 3.04969 10.5 3.42857 10.5H20.5714C20.9503 10.5 21.3137 10.658 21.5816 10.9393C21.8495 11.2206 22 11.6022 22 12C22 12.3978 21.8495 12.7794 21.5816 13.0607C21.3137 13.342 20.9503 13.5 20.5714 13.5H3.42857C3.04969 13.5 2.68633 13.342 2.41842 13.0607C2.15051 12.7794 2 12.3978 2 12ZM2 19.5C2 19.1022 2.15051 18.7206 2.41842 18.4393C2.68633 18.158 3.04969 18 3.42857 18H20.5714C20.9503 18 21.3137 18.158 21.5816 18.4393C21.8495 18.7206 22 19.1022 22 19.5C22 19.8978 21.8495 20.2794 21.5816 20.5607C21.3137 20.842 20.9503 21 20.5714 21H3.42857C3.04969 21 2.68633 20.842 2.41842 20.5607C2.15051 20.2794 2 19.8978 2 19.5Z" fill={color} />
         </mask>
@@ -45,8 +46,8 @@ export const HamburgerMenuIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const CategoriesIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const CategoriesIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10133" maskUnits="userSpaceOnUse" x="2" y="2" width="20" height="20">
             <path d="M2.8334 10.3323C2.61237 10.3323 2.40039 10.2445 2.2441 10.0882C2.0878 9.93194 2 9.71996 2 9.49893V2.83337C2 2.61234 2.0878 2.40036 2.2441 2.24407C2.40039 2.08777 2.61237 1.99997 2.8334 1.99997H9.50063C9.72166 1.99997 9.93364 2.08777 10.0899 2.24407C10.2462 2.40036 10.334 2.61234 10.334 2.83337V9.49893C10.334 9.71996 10.2462 9.93194 10.0899 10.0882C9.93364 10.2445 9.72166 10.3323 9.50063 10.3323H2.8334ZM14.501 10.3323C14.28 10.3323 14.068 10.2445 13.9117 10.0882C13.7554 9.93194 13.6676 9.71996 13.6676 9.49893V2.83337C13.6676 2.61234 13.7554 2.40036 13.9117 2.24407C14.068 2.08777 14.28 1.99997 14.501 1.99997H21.1666C21.3876 1.99997 21.5996 2.08777 21.7559 2.24407C21.9122 2.40036 22 2.61234 22 2.83337V9.49893C22 9.71996 21.9122 9.93194 21.7559 10.0882C21.5996 10.2445 21.3876 10.3323 21.1666 10.3323H14.501ZM2.8334 22C2.61237 22 2.40039 21.9122 2.2441 21.7559C2.0878 21.5996 2 21.3876 2 21.1666V14.4993C2 14.2783 2.0878 14.0663 2.2441 13.91C2.40039 13.7537 2.61237 13.6659 2.8334 13.6659H9.50063C9.72166 13.6659 9.93364 13.7537 10.0899 13.91C10.2462 14.0663 10.334 14.2783 10.334 14.4993V21.1666C10.334 21.3876 10.2462 21.5996 10.0899 21.7559C9.93364 21.9122 9.72166 22 9.50063 22H2.8334ZM14.501 22C14.28 22 14.068 21.9122 13.9117 21.7559C13.7554 21.5996 13.6676 21.3876 13.6676 21.1666V14.4993C13.6676 14.2783 13.7554 14.0663 13.9117 13.91C14.068 13.7537 14.28 13.6659 14.501 13.6659H21.1666C21.3876 13.6659 21.5996 13.7537 21.7559 13.91C21.9122 14.0663 22 14.2783 22 14.4993V21.1666C22 21.3876 21.9122 21.5996 21.7559 21.7559C21.5996 21.9122 21.3876 22 21.1666 22H14.501Z" fill="black" />
         </mask>
@@ -56,8 +57,8 @@ export const CategoriesIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ProfileIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ProfileIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10121" maskUnits="userSpaceOnUse" x="2" y="0" width="21" height="25">
             <path d="M18.0005 6C18.0005 9.31371 15.3142 12 12.0005 12C8.68683 12 6.00054 9.31371 6.00054 6C6.00054 2.68629 8.68683 0 12.0005 0C15.3142 0 18.0005 2.68629 18.0005 6Z" fill={color} />
             <path d="M2.00049 20.0005C2.00049 16.6868 4.68678 14.0005 8.00049 14.0005H16.0005C19.3142 14.0005 22.0005 16.6868 22.0005 20.0005V21.0005C22.0005 22.6574 20.6573 24.0005 19.0005 24.0005H5.00049C3.34363 24.0005 2.00049 22.6574 2.00049 21.0005V20.0005Z" fill={color} />
@@ -68,8 +69,8 @@ export const ProfileIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const SettingsIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SettingsIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_623_10100)">
             <mask id="mask0_623_10100" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
                 <path d="M23.7032 10.176L21.0205 9.37605C20.8351 8.7291 20.58 8.10412 20.2598 7.51205L21.5731 5.05607C21.6224 4.96336 21.6404 4.85725 21.6245 4.75349C21.6087 4.64973 21.5597 4.55385 21.485 4.48007L19.5711 2.56008C19.4973 2.48541 19.4013 2.43653 19.2974 2.42068C19.1936 2.40482 19.0874 2.42285 18.9946 2.47208L16.5522 3.77607C15.9537 3.4406 15.3199 3.17231 14.6623 2.97608L13.8615 0.32809C13.8277 0.230504 13.7637 0.14617 13.6788 0.087229C13.5939 0.0282876 13.4924 -0.0022219 13.3891 9.20168e-05H10.6824C10.5785 0.000575673 10.4773 0.0341995 10.3938 0.0960701C10.3103 0.157941 10.2487 0.244829 10.218 0.34409L9.4172 2.98408C8.75417 3.17926 8.11494 3.44758 7.51134 3.78407L5.10899 2.48808C5.0162 2.43885 4.90998 2.42082 4.80612 2.43668C4.70226 2.45253 4.60628 2.50141 4.53243 2.57608L2.58653 4.47207C2.51179 4.54585 2.46286 4.64173 2.44699 4.74549C2.43112 4.84925 2.44916 4.95536 2.49844 5.04807L3.79571 7.44805C3.45943 8.04853 3.19086 8.68441 2.99493 9.34405L0.344337 10.144C0.244978 10.1747 0.158004 10.2362 0.0960724 10.3197C0.034141 10.4031 0.000484132 10.5042 0 10.608V13.312C0.000484132 13.4159 0.034141 13.5169 0.0960724 13.6004C0.158004 13.6838 0.244978 13.7454 0.344337 13.776L3.01094 14.576C3.20901 15.2247 3.47754 15.8497 3.81172 16.44L2.49844 18.952C2.44916 19.0447 2.43112 19.1508 2.44699 19.2546C2.46286 19.3583 2.51179 19.4542 2.58653 19.528L4.5004 21.44C4.57425 21.5146 4.67023 21.5635 4.77409 21.5794C4.87795 21.5952 4.98416 21.5772 5.07696 21.528L7.55138 20.208C8.13672 20.5235 8.75417 20.7756 9.39318 20.96L10.194 23.656C10.2246 23.7552 10.2862 23.8421 10.3698 23.904C10.4533 23.9659 10.5544 23.9995 10.6584 24H13.3651C13.469 23.9995 13.5702 23.9659 13.6537 23.904C13.7372 23.8421 13.7988 23.7552 13.8295 23.656L14.6303 20.952C15.2639 20.7667 15.8759 20.5146 16.4561 20.2L18.9465 21.528C19.0393 21.5772 19.1455 21.5952 19.2494 21.5794C19.3532 21.5635 19.4492 21.5146 19.5231 21.44L21.4369 19.528C21.5117 19.4542 21.5606 19.3583 21.5765 19.2546C21.5924 19.1508 21.5743 19.0447 21.525 18.952L20.1957 16.472C20.5139 15.8902 20.769 15.276 20.9565 14.64L23.6551 13.84C23.7545 13.8094 23.8414 13.7478 23.9034 13.6644C23.9653 13.5809 23.999 13.4799 23.9995 13.376V10.648C24.0042 10.5486 23.9783 10.45 23.9254 10.3656C23.8724 10.2813 23.7949 10.2151 23.7032 10.176ZM12.0358 16.4C11.1647 16.4 10.3131 16.142 9.58886 15.6585C8.86458 15.175 8.30007 14.4878 7.96671 13.6838C7.63336 12.8798 7.54614 11.9952 7.71608 11.1416C7.88603 10.2881 8.30549 9.50413 8.92145 8.88878C9.5374 8.27343 10.3222 7.85437 11.1765 7.6846C12.0309 7.51482 12.9164 7.60196 13.7212 7.93498C14.526 8.26801 15.2139 8.83196 15.6978 9.55554C16.1818 10.2791 16.4401 11.1298 16.4401 12C16.4401 13.167 15.976 14.2861 15.1501 15.1113C14.3241 15.9364 13.2039 16.4 12.0358 16.4Z" fill={color} />
@@ -86,8 +87,8 @@ export const SettingsIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const SearchIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SearchIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10124" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M9.6405 0.5C4.59625 0.5 0.5 4.55659 0.5 9.56934C0.5 14.5821 4.59625 18.6387 9.6405 18.6387C11.5211 18.6387 13.2705 18.0746 14.7244 17.1075L20.6875 23.0214C21.3309 23.6595 22.3724 23.6595 23.0157 23.0214C23.6614 22.3811 23.6614 21.3411 23.0157 20.7007L17.0908 14.8247C18.1547 13.3423 18.781 11.528 18.781 9.56934C18.781 4.55659 14.6848 0.5 9.6405 0.5ZM3.79675 9.56934C3.79675 6.37467 6.40918 3.77783 9.6405 3.77783C12.8718 3.77783 15.4843 6.37467 15.4843 9.56934C15.4843 12.764 12.8718 15.3608 9.6405 15.3608C6.40918 15.3608 3.79675 12.764 3.79675 9.56934Z" fill={color} />
         </mask>
@@ -97,8 +98,8 @@ export const SearchIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ArrowLeftIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ArrowLeftIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10103" maskUnits="userSpaceOnUse" x="5" y="0" width="15" height="24">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5489 0.939615C19.151 1.5254 19.151 2.47515 18.5489 3.06093L9.36108 12.0003L18.5489 20.9396C19.151 21.5254 19.151 22.4751 18.5489 23.0609C17.9469 23.6467 16.9707 23.6467 16.3686 23.0609L5.00049 12.0003L16.3686 0.939615C16.9707 0.353828 17.9469 0.353828 18.5489 0.939615Z" fill={color} />
         </mask>
@@ -108,8 +109,8 @@ export const ArrowLeftIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ArrowRightIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ArrowRightIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10104" maskUnits="userSpaceOnUse" x="5" y="0" width="15" height="24">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M5.45204 0.939615C4.84997 1.5254 4.84997 2.47515 5.45204 3.06093L14.6399 12.0003L5.45204 20.9396C4.84997 21.5254 4.84997 22.4751 5.45204 23.0609C6.05411 23.6467 7.03026 23.6467 7.63234 23.0609L19.0005 12.0003L7.63234 0.939615C7.03026 0.353828 6.05411 0.353828 5.45204 0.939615Z" fill={color} />
         </mask>
@@ -119,8 +120,8 @@ export const ArrowRightIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ArrowDownIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ArrowDownIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10105" maskUnits="userSpaceOnUse" x="0" y="5" width="24" height="15">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0611 5.45183C22.4754 4.84976 21.5256 4.84976 20.9398 5.45183L12.0005 14.6397L3.06115 5.45183C2.47536 4.84976 1.52562 4.84976 0.939829 5.45183C0.354042 6.0539 0.354042 7.03005 0.939829 7.63212L12.0005 19.0003L23.0611 7.63212C23.6469 7.03005 23.6469 6.0539 23.0611 5.45183Z" fill={color} />
         </mask>
@@ -130,8 +131,8 @@ export const ArrowDownIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ArrowUpIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ArrowUpIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10106" maskUnits="userSpaceOnUse" x="0" y="5" width="24" height="15">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M23.0611 18.5487C22.4754 19.1508 21.5256 19.1508 20.9398 18.5487L12.0005 9.36086L3.06115 18.5487C2.47536 19.1508 1.52562 19.1508 0.939829 18.5487C0.354042 17.9466 0.354042 16.9705 0.939829 16.3684L12.0005 5.00027L23.0611 16.3684C23.6469 16.9705 23.6469 17.9466 23.0611 18.5487Z" fill={color} />
         </mask>
@@ -141,8 +142,8 @@ export const ArrowUpIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const CloseIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const CloseIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10107" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M1.93934 1.93934C2.52513 1.35355 3.47487 1.35355 4.06066 1.93934L22.0607 19.9393C22.6464 20.5251 22.6464 21.4749 22.0607 22.0607C21.4749 22.6464 20.5251 22.6464 19.9393 22.0607L1.93934 4.06066C1.35355 3.47487 1.35355 2.52513 1.93934 1.93934Z" fill={color} />
             <path fill-rule="evenodd" clip-rule="evenodd" d="M22.0607 1.93934C21.4749 1.35355 20.5251 1.35355 19.9393 1.93934L1.93934 19.9393C1.35355 20.5251 1.35355 21.4749 1.93934 22.0607C2.52513 22.6464 3.47487 22.6464 4.06066 22.0607L22.0607 4.06066C22.6464 3.47487 22.6464 2.52513 22.0607 1.93934Z" fill={color} />
@@ -153,8 +154,8 @@ export const CloseIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const AddIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const AddIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10109" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
             <path d="M13.5 2C13.5 1.17157 12.8284 0.5 12 0.5C11.1716 0.5 10.5 1.17157 10.5 2V10.5H2C1.17157 10.5 0.5 11.1716 0.5 12C0.5 12.8284 1.17157 13.5 2 13.5H10.5V22C10.5 22.8284 11.1716 23.5 12 23.5C12.8284 23.5 13.5 22.8284 13.5 22V13.5H22C22.8284 13.5 23.5 12.8284 23.5 12C23.5 11.1716 22.8284 10.5 22 10.5H13.5V2Z" fill={color} />
         </mask>
@@ -164,8 +165,8 @@ export const AddIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const MinusIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const MinusIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10110" maskUnits="userSpaceOnUse" x="2" y="10" width="20" height="4">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M21.5 11.9718C21.5 12.8002 20.8284 13.4718 20 13.4718H4C3.17157 13.4718 2.5 12.8002 2.5 11.9718C2.5 11.1433 3.17157 10.4718 4 10.4718L20 10.4718C20.8284 10.4718 21.5 11.1433 21.5 11.9718Z" fill={color} />
         </mask>
@@ -175,8 +176,8 @@ export const MinusIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const CheckIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const CheckIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10102" maskUnits="userSpaceOnUse" x="0" y="4" width="24" height="18">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M23.5088 4.60208C24.1722 5.27858 24.1624 6.3656 23.4869 7.03002L9.19481 21.0882L0.513072 12.5486C-0.162402 11.8842 -0.17218 10.7971 0.491232 10.1206C1.15464 9.44414 2.24003 9.43435 2.9155 10.0988L9.19481 16.2753L21.0845 4.5802C21.76 3.91579 22.8454 3.92558 23.5088 4.60208Z" fill={color} />
         </mask>
@@ -186,8 +187,8 @@ export const CheckIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const HeartOutlinedIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const HeartOutlinedIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10117" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="22">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M0.25 7.83489C0.25 4.26192 3.17257 1.38739 6.75 1.38739C8.63471 1.38739 10.2293 2.39582 11.2598 3.24999C11.536 3.47887 11.784 3.70698 12 3.91935C12.216 3.70698 12.464 3.47887 12.7402 3.24999C13.7707 2.39582 15.3653 1.38739 17.25 1.38739C20.8274 1.38739 23.75 4.26192 23.75 7.83489C23.75 9.17468 23.4802 11.3519 21.9931 13.9317C20.5101 16.5045 17.8558 19.4097 13.1922 22.2768L13.1873 22.2798C12.8296 22.4975 12.4188 22.6126 12 22.6126C11.5812 22.6126 11.1704 22.4975 10.8127 22.2798L10.8078 22.2768C6.14418 19.4097 3.48987 16.5045 2.00687 13.9317C0.519753 11.3519 0.25 9.17468 0.25 7.83489ZM13.0014 6.53558C12.7654 6.85139 12.3943 7.03739 12 7.03739C11.6062 7.03739 11.2355 6.85182 10.9995 6.53668C10.9992 6.53631 10.9989 6.53595 10.9986 6.53558L10.999 6.53605L10.9995 6.53668L10.9995 6.53679L11 6.53743C11.0001 6.53749 10.9996 6.53682 10.9985 6.53545L10.9858 6.51897C10.9731 6.5026 10.952 6.47579 10.923 6.44003C10.8648 6.3684 10.7753 6.26156 10.6581 6.13127C10.4222 5.86907 10.0816 5.5205 9.66447 5.17479C8.79478 4.45396 7.76434 3.88739 6.75 3.88739C4.52933 3.88739 2.75 5.66646 2.75 7.83489C2.75 8.81245 2.93962 10.5439 4.1728 12.6832C5.39901 14.8105 7.69543 17.4074 12 20.0748C16.3046 17.4074 18.601 14.8105 19.8272 12.6832C21.0604 10.5439 21.25 8.81245 21.25 7.83489C21.25 5.66646 19.4707 3.88739 17.25 3.88739C16.2357 3.88739 15.2052 4.45396 14.3355 5.17479C13.9184 5.5205 13.5778 5.86907 13.3419 6.13127C13.2247 6.26156 13.1352 6.3684 13.077 6.44003C13.048 6.47579 13.0269 6.5026 13.0142 6.51897L13.0015 6.53545C13.0008 6.53636 13.0003 6.53696 13.0001 6.53724L13.0005 6.53679L13.001 6.53605L13.0014 6.53558Z" fill={color} />
         </mask>
@@ -197,8 +198,8 @@ export const HeartOutlinedIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const HeartFilledIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const HeartFilledIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10118" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="22">
             <path d="M6.75 1.38739C3.17257 1.38739 0.25 4.26192 0.25 7.83489C0.25 9.17468 0.519753 11.3519 2.00687 13.9317C3.48987 16.5045 6.14418 19.4097 10.8078 22.2768L10.8127 22.2798C11.1704 22.4975 11.5812 22.6126 12 22.6126C12.4188 22.6126 12.8296 22.4975 13.1873 22.2798L13.1922 22.2768C17.8558 19.4097 20.5101 16.5045 21.9931 13.9317C23.4802 11.3519 23.75 9.17468 23.75 7.83489C23.75 4.26192 20.8274 1.38739 17.25 1.38739C15.3653 1.38739 13.7707 2.39582 12.7402 3.24999C12.464 3.47887 12.216 3.70698 12 3.91935C11.784 3.70698 11.536 3.47887 11.2598 3.24999C10.2293 2.39582 8.63471 1.38739 6.75 1.38739Z" fill={color} />
         </mask>
@@ -208,8 +209,8 @@ export const HeartFilledIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const StarOutlinedIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const StarOutlinedIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10119" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="23">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M15.6699 9.49869C14.8555 9.38033 14.1515 8.86871 13.7874 8.13062L12 4.50699L10.2126 8.13062C9.84851 8.86871 9.1445 9.38033 8.33006 9.49869L4.32991 10.08L7.22492 12.9026C7.81407 13.477 8.08286 14.3045 7.94369 15.1154L7.26025 19.098L10.8366 17.2177C11.5649 16.8348 12.4351 16.8348 13.1634 17.2177L16.7397 19.098L16.0563 15.1154C15.9171 14.3045 16.1859 13.477 16.7751 12.9026L19.6701 10.08L15.6699 9.49869ZM23.2242 8.07031C23.7201 8.14399 24.0658 8.60304 23.9893 9.09893C23.9609 9.29729 23.8674 9.47865 23.7257 9.6175L18.5203 14.6926L19.7501 21.859C19.8351 22.352 19.5036 22.8196 19.0105 22.9046C18.815 22.9386 18.611 22.9074 18.4353 22.8139L12 19.4305L5.56472 22.8139C5.41511 22.8929 5.24637 22.9284 5.07761 22.9164C4.90886 22.9043 4.74686 22.8453 4.60997 22.7458C4.47308 22.6464 4.36679 22.5106 4.30315 22.3539C4.23951 22.1971 4.22106 22.0257 4.2499 21.859L5.47971 14.6926L0.274255 9.6175C0.101883 9.44947 0.00326779 9.21988 7.97563e-05 8.97919C-0.00310828 8.73849 0.0893913 8.50637 0.257253 8.33384C0.396103 8.19216 0.577458 8.09865 0.775815 8.07031L7.97051 7.02469L11.1867 0.504404C11.4106 0.056684 11.9547 -0.127505 12.4024 0.0935217C12.5809 0.181366 12.7254 0.325883 12.8133 0.504404L16.0295 7.02469L23.2242 8.07031Z" fill={color} />
         </mask>
@@ -219,8 +220,8 @@ export const StarOutlinedIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const StarFilledIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const StarFilledIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_623_10120)">
             <mask id="mask0_623_10120" maskUnits="userSpaceOnUse" x="0" y="0" width="25" height="23">
                 <path d="M23.2244 8.0704L16.0296 7.02476L12.8134 0.50441C12.7256 0.325886 12.581 0.181367 12.4025 0.0935227C11.9548 -0.127506 11.4107 0.0566846 11.1868 0.50441L7.9706 7.02476L0.775824 8.0704C0.577465 8.09873 0.396107 8.19225 0.257256 8.33393C0.0893923 8.50647 -0.00310831 8.73859 7.97572e-05 8.97929C0.00326783 9.21998 0.101884 9.44957 0.274258 9.6176L5.47977 14.6928L4.24994 21.8592C4.2211 22.0259 4.23955 22.1974 4.30319 22.3541C4.36684 22.5109 4.47313 22.6467 4.61002 22.7461C4.74691 22.8455 4.90891 22.9046 5.07767 22.9166C5.24642 22.9286 5.41517 22.8931 5.56478 22.8142L12.0001 19.4307L18.4355 22.8142C18.6112 22.9077 18.8152 22.9388 19.0107 22.9048C19.5038 22.8198 19.8353 22.3523 19.7503 21.8592L18.5205 14.6928L23.726 9.6176C23.8677 9.47875 23.9612 9.29739 23.9895 9.09903C24.066 8.60313 23.7203 8.14407 23.2244 8.0704Z" fill={color} />
@@ -237,8 +238,8 @@ export const StarFilledIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const EyeVisibleIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const EyeVisibleIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10125" maskUnits="userSpaceOnUse" x="0" y="3" width="24" height="18">
             <path d="M12 8.72751C11.132 8.72751 10.2996 9.07231 9.68583 9.68607C9.07208 10.2998 8.72727 11.1323 8.72727 12.0002C8.72727 12.8682 9.07208 13.7007 9.68583 14.3144C10.2996 14.9282 11.132 15.273 12 15.273C12.868 15.273 13.7004 14.9282 14.3142 14.3144C14.9279 13.7007 15.2727 12.8682 15.2727 12.0002C15.2727 11.1323 14.9279 10.2998 14.3142 9.68607C13.7004 9.07231 12.868 8.72751 12 8.72751ZM12 17.4548C10.5534 17.4548 9.16598 16.8801 8.14305 15.8572C7.12013 14.8343 6.54545 13.4469 6.54545 12.0002C6.54545 10.5536 7.12013 9.16622 8.14305 8.14329C9.16598 7.12037 10.5534 6.54569 12 6.54569C13.4466 6.54569 14.834 7.12037 15.8569 8.14329C16.8799 9.16622 17.4545 10.5536 17.4545 12.0002C17.4545 13.4469 16.8799 14.8343 15.8569 15.8572C14.834 16.8801 13.4466 17.4548 12 17.4548ZM12 3.81842C6.69818 3.81842 1.94182 7.09115 0 12.0002C2.60727 18.633 10.0909 21.8839 16.7236 19.2766C20.0509 17.9675 22.6909 15.3384 24 12.0002C22.0582 7.09115 17.3018 3.81842 12 3.81842Z" fill={color} />
         </mask>
@@ -248,8 +249,8 @@ export const EyeVisibleIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const EyeInvisibleIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const EyeInvisibleIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10131" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="22">
             <path d="M20.9512 2.11359C21.4393 1.62543 22.2316 1.62544 22.7197 2.11359C23.2076 2.60169 23.2076 3.39306 22.7197 3.88116L19.9912 6.6087C21.7435 7.99604 23.1451 9.83906 24 12.0003C22.6909 15.3384 20.0508 17.9676 16.7236 19.2767C13.573 20.5151 10.2319 20.4287 7.31152 19.2884L4.71973 21.8812C4.23158 22.3693 3.44031 22.3693 2.95215 21.8812C2.464 21.393 2.464 20.6017 2.95215 20.1136L20.9512 2.11359ZM15.2139 11.386C15.2523 11.587 15.2724 11.7927 15.2725 12.0003C15.2724 12.8682 14.9281 13.7011 14.3145 14.3148C13.7007 14.9284 12.8679 15.2728 12 15.2728C11.7926 15.2728 11.5875 15.2515 11.3867 15.2132L9.66895 16.931C10.391 17.2725 11.186 17.4554 12 17.4554C13.4466 17.4554 14.8345 16.8806 15.8574 15.8577C16.8802 14.8349 17.454 13.4468 17.4541 12.0003C17.4541 11.1864 17.2718 10.3913 16.9307 9.66925L15.2139 11.386ZM12 3.81866C13.3901 3.81866 14.7424 4.04467 16.0166 4.46515L13.6719 6.80988C13.1364 6.63738 12.573 6.5462 12 6.5462C10.5534 6.5462 9.1655 7.12093 8.14258 8.14386C7.12002 9.16669 6.54595 10.554 6.5459 12.0003C6.54592 12.5732 6.63713 13.1368 6.80957 13.6722L3.5 16.9818C1.99886 15.6687 0.780641 13.9861 0 12.0003C1.94186 7.0913 6.69824 3.81866 12 3.81866ZM8.7373 11.7444C8.79803 10.9702 9.1325 10.239 9.68555 9.68585C10.2387 9.13274 10.9698 8.7983 11.7441 8.73761L8.7373 11.7444Z" fill={color} />
         </mask>
@@ -259,8 +260,8 @@ export const EyeInvisibleIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ShoppingBagOutlinedIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ShoppingBagOutlinedIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10122" maskUnits="userSpaceOnUse" x="2" y="0" width="20" height="24">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M8.66865 1.30393C9.56448 0.461183 10.764 0 12 0C13.236 0 14.4356 0.461183 15.3314 1.30393C16.2298 2.14912 16.75 3.31233 16.75 4.5426V11.3011C16.75 11.9914 16.1904 12.5511 15.5 12.5511C14.8097 12.5511 14.25 11.9914 14.25 11.3011V4.5426C14.25 4.02636 14.0327 3.51461 13.6184 3.12483C13.2015 2.73261 12.6206 2.5 12 2.5C11.3795 2.5 10.7986 2.73261 10.3816 3.12483C9.96731 3.51461 9.75002 4.02636 9.75002 4.5426V11.3011C9.75002 11.9914 9.19037 12.5511 8.50002 12.5511C7.80966 12.5511 7.25002 11.9914 7.25002 11.3011V4.5426C7.25002 3.31233 7.77023 2.14912 8.66865 1.30393Z" fill={color} />
             <path fill-rule="evenodd" clip-rule="evenodd" d="M2.87302 10.215C2.99483 8.51449 4.40989 7.19717 6.11471 7.19717H17.8852C19.59 7.19717 21.0051 8.5145 21.1269 10.215L21.8433 20.215C21.9781 22.0965 20.4879 23.6972 18.6016 23.6972H5.39836C3.51199 23.6972 2.02188 22.0965 2.15667 20.215L2.87302 10.215ZM6.11471 9.69717C5.72129 9.69717 5.39474 10.0012 5.36663 10.3936L4.65028 20.3936C4.61917 20.8278 4.96304 21.1972 5.39836 21.1972H18.6016C19.0369 21.1972 19.3808 20.8278 19.3497 20.3936L18.6333 10.3936C18.6052 10.0012 18.2786 9.69717 17.8852 9.69717H6.11471Z" fill={color} />
@@ -271,8 +272,8 @@ export const ShoppingBagOutlinedIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ShoppingBagFilledIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ShoppingBagFilledIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10123" maskUnits="userSpaceOnUse" x="2" y="0" width="20" height="24">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M8.66885 1.33732C9.56468 0.494569 10.7642 0.0333862 12.0002 0.0333862C13.2362 0.0333862 14.4358 0.494569 15.3316 1.33732C16.23 2.1825 16.7502 3.34572 16.7502 4.57598V10.315C16.7502 11.0053 16.1906 11.565 15.5002 11.565C14.8099 11.565 14.2502 11.0053 14.2502 10.315V4.57598C14.2502 4.05975 14.0329 3.54799 13.6186 3.15821C13.2017 2.766 12.6208 2.53339 12.0002 2.53339C11.3797 2.53339 10.7988 2.766 10.3818 3.15821C9.96751 3.54799 9.75022 4.05975 9.75022 4.57598V10.315C9.75022 11.0053 9.19057 11.565 8.50022 11.565C7.80986 11.565 7.25022 11.0053 7.25022 10.315V4.57598C7.25022 3.34572 7.77042 2.1825 8.66885 1.33732Z" fill={color} />
             <path d="M6.11496 7.23057C4.41014 7.23057 2.99507 8.54789 2.87326 10.2483L2.15691 20.2483C2.02213 22.1299 3.51223 23.7306 5.39861 23.7306H18.6018C20.4882 23.7306 21.9783 22.1299 21.8435 20.2484L21.1272 10.2483C21.0053 8.54789 19.5903 7.23057 17.8855 7.23057H6.11496Z" fill={color} />
@@ -283,8 +284,8 @@ export const ShoppingBagFilledIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const SuccessIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SuccessIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10112" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <circle cx="12" cy="12" r="11" fill="#D9D9D9" />
         </mask>
@@ -295,8 +296,8 @@ export const SuccessIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const InfoIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const InfoIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10111" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <circle cx="12" cy="12" r="11" fill="#D9D9D9" />
         </mask>
@@ -308,8 +309,8 @@ export const InfoIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const DeleteIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const DeleteIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10113" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <circle cx="12" cy="12" r="11" fill="#D9D9D9" />
         </mask>
@@ -320,8 +321,8 @@ export const DeleteIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const WarningIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const WarningIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10114" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <circle cx="12" cy="12" r="11" fill="#D9D9D9" />
         </mask>
@@ -333,8 +334,8 @@ export const WarningIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const SendIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SendIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10126" maskUnits="userSpaceOnUse" x="0" y="1" width="23" height="23">
             <path d="M0.823462 8.43963C0.690283 8.48401 0.572231 8.56487 0.482734 8.67302C0.393238 8.78117 0.33589 8.91226 0.317214 9.05139C0.298538 9.19052 0.319284 9.3321 0.377092 9.46002C0.4349 9.58795 0.527448 9.69708 0.644211 9.775L7.27652 13.4311C7.40013 13.4992 7.54046 13.5311 7.68136 13.523C7.82227 13.5149 7.95804 13.4673 8.07307 13.3855L15.119 8.36114C15.4595 8.1331 15.8668 8.5404 15.6388 8.88087L10.6144 15.9268C10.5326 16.0419 10.485 16.1776 10.4769 16.3185C10.4688 16.4595 10.5007 16.5998 10.5688 16.7234L14.2249 23.3557C14.3028 23.4725 14.412 23.565 14.5399 23.6228C14.6678 23.6806 14.8094 23.7014 14.9485 23.6827C15.0876 23.664 15.2187 23.6067 15.3269 23.5172C15.435 23.4277 15.5159 23.3096 15.5603 23.1764L22.4546 2.49357C22.4984 2.36151 22.5047 2.21984 22.4727 2.08442C22.4406 1.94899 22.3716 1.82515 22.2732 1.72675C22.1748 1.62835 22.0509 1.55926 21.9155 1.52723C21.7801 1.49519 21.6384 1.50146 21.5063 1.54534L0.823462 8.43963Z" fill={color} />
         </mask>
@@ -344,8 +345,8 @@ export const SendIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const EditIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const EditIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10135" maskUnits="userSpaceOnUse" x="2" y="2" width="20" height="20">
             <path d="M8.14132 20.6086L18.1416 10.6084L13.3916 5.85845L3.3914 15.8587C3.25373 15.9965 3.15593 16.1691 3.10839 16.358L2 22L7.64093 20.8916C7.83033 20.8443 8.00358 20.7463 8.14132 20.6086ZM21.3699 7.38006C21.7733 6.97646 22 6.42914 22 5.85845C22 5.28776 21.7733 4.74044 21.3699 4.33684L19.6632 2.63014C19.2596 2.22666 18.7122 2 18.1416 2C17.5709 2 17.0235 2.22666 16.6199 2.63014L14.9132 4.33684L19.6632 9.08676L21.3699 7.38006Z" fill={color} />
         </mask>
@@ -355,8 +356,8 @@ export const EditIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const CreateIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const CreateIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10136" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="23">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M4 5.25C3.58579 5.25 3.25 5.58579 3.25 6V20C3.25 20.4142 3.58579 20.75 4 20.75H18C18.4142 20.75 18.75 20.4142 18.75 20V13C18.75 12.3096 19.3096 11.75 20 11.75C20.6904 11.75 21.25 12.3096 21.25 13V20C21.25 21.7949 19.7949 23.25 18 23.25H4C2.20507 23.25 0.75 21.7949 0.75 20V6C0.75 4.20507 2.20507 2.75 4 2.75H11C11.6904 2.75 12.25 3.30964 12.25 4C12.25 4.69036 11.6904 5.25 11 5.25H4Z" fill={color} />
             <path d="M13.0947 14.3008L20.2425 7.15297L16.8474 3.75789L9.6996 10.9057C9.6012 11.0042 9.5313 11.1276 9.49732 11.2626L8.70508 15.2953L12.737 14.5031C12.8724 14.4692 12.9962 14.3992 13.0947 14.3008ZM22.55 4.84548C22.8384 4.557 23.0004 4.1658 23.0004 3.75789C23.0004 3.34998 22.8384 2.95877 22.55 2.67029L21.3301 1.4504C21.0416 1.16201 20.6504 1 20.2425 1C19.8346 1 19.4434 1.16201 19.1549 1.4504L17.935 2.67029L21.3301 6.06537L22.55 4.84548Z" fill={color} />
@@ -367,8 +368,8 @@ export const CreateIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ChatIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ChatIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10137" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <path d="M12.0001 1C18.0747 1 22.9988 5.9241 22.9988 11.9987C22.9988 18.0732 18.0747 22.9973 12.0001 22.9973C10.2208 22.9997 8.46767 22.5686 6.89236 21.7413L2.17393 22.9698C2.01627 23.0109 1.85062 23.01 1.69339 22.9674C1.53616 22.9247 1.39281 22.8416 1.27756 22.7265C1.1623 22.6114 1.07914 22.4681 1.0363 22.3109C0.993472 22.1537 0.992461 21.9881 1.03337 21.8304L2.26082 17.113C1.4313 15.536 0.999024 13.7805 1.00148 11.9987C1.00148 5.9241 5.92557 1 12.0001 1Z" fill={color} />
         </mask>
@@ -378,8 +379,8 @@ export const ChatIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const GoogleIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const GoogleIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10129" maskUnits="userSpaceOnUse" x="1" y="1" width="22" height="22">
             <path d="M22.567 9.93722C22.7044 10.6736 22.7793 11.4435 22.7793 12.247C22.7793 18.5314 18.5733 23 12.2207 23C10.776 23.0004 9.34544 22.7162 8.01066 22.1636C6.67588 21.6109 5.46308 20.8007 4.44155 19.7792C3.42001 18.7576 2.60978 17.5448 2.05713 16.21C1.50449 14.8753 1.22026 13.4447 1.2207 12C1.22026 10.5553 1.50449 9.12474 2.05713 7.78996C2.60978 6.45518 3.42001 5.24238 4.44155 4.22084C5.46308 3.19931 6.67588 2.38907 8.01066 1.83643C9.34544 1.28378 10.776 0.99956 12.2207 1C15.1908 1 17.6727 2.09285 19.5768 3.86733L16.4759 6.9682V6.96038C15.3216 5.86083 13.8566 5.29653 12.2207 5.29653C8.59128 5.29653 5.64126 8.36276 5.64126 11.9933C5.64126 15.6227 8.59128 18.6957 12.2207 18.6957C15.5138 18.6957 17.7553 16.8128 18.2157 14.227H12.2207V9.93722H22.5681H22.567Z" fill={color} />
         </mask>
@@ -389,8 +390,8 @@ export const GoogleIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const FacebookIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const FacebookIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10130" maskUnits="userSpaceOnUse" x="6" y="0" width="12" height="24">
             <path d="M9.14526 24V12.7385H6.16748V8.68382H9.14526V5.2206C9.14526 2.49917 10.9042 0 14.9573 0C16.5983 0 17.8118 0.15732 17.8118 0.15732L17.7162 3.9437C17.7162 3.9437 16.4786 3.93166 15.1282 3.93166C13.6666 3.93166 13.4324 4.60522 13.4324 5.72316V8.68382H17.8324L17.6409 12.7385H13.4324V24H9.14526Z" fill={color} />
         </mask>
@@ -400,8 +401,8 @@ export const FacebookIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const AppleIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const AppleIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_623_10128)">
             <mask id="mask0_623_10128" maskUnits="userSpaceOnUse" x="2" y="-1" width="20" height="25">
                 <path d="M16.7729 0.0118884C16.7219 -0.0451115 14.8844 0.0343885 13.2854 1.76989C11.6864 3.50389 11.9324 5.49289 11.9684 5.54389C12.0044 5.59489 14.2484 5.67439 15.6809 3.65689C17.1134 1.63939 16.8239 0.0703885 16.7729 0.0118884ZM21.7439 17.6114C21.6719 17.4674 18.2564 15.7604 18.5744 12.4784C18.8924 9.19489 21.0869 8.29489 21.1214 8.19739C21.1559 8.09989 20.2259 7.01239 19.2404 6.46189C18.5168 6.07377 17.716 5.8514 16.8959 5.81089C16.7339 5.80639 16.1714 5.66839 15.0149 5.98489C14.2529 6.19339 12.5354 6.86839 12.0629 6.89539C11.5889 6.92239 10.1789 6.11239 8.66239 5.89789C7.69189 5.71039 6.66289 6.09439 5.92639 6.38989C5.19139 6.68389 3.79339 7.52089 2.81539 9.74539C1.83739 11.9684 2.34889 15.4904 2.71489 16.5854C3.08089 17.6789 3.65239 19.4714 4.62439 20.7794C5.48839 22.2554 6.63439 23.2799 7.11289 23.6279C7.59139 23.9759 8.94139 24.2069 9.87739 23.7284C10.6304 23.2664 11.9894 23.0009 12.5264 23.0204C13.0619 23.0399 14.1179 23.2514 15.1994 23.8289C16.0559 24.1244 16.8659 24.0014 17.6774 23.6714C18.4889 23.3399 19.6634 22.0829 21.0344 19.5344C21.5549 18.3494 21.7919 17.7089 21.7439 17.6114Z" fill={color} />
@@ -419,8 +420,8 @@ export const AppleIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const InboxIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const InboxIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10138" maskUnits="userSpaceOnUse" x="0" y="2" width="24" height="20">
             <path d="M4 2C2.93913 2 1.92172 2.42143 1.17157 3.17157C0.421427 3.92172 0 4.93913 0 6V6.402L12 12.864L24 6.404V6C24 4.93913 23.5786 3.92172 22.8284 3.17157C22.0783 2.42143 21.0609 2 20 2H4ZM24 8.674L12.474 14.88C12.3283 14.9584 12.1655 14.9995 12 14.9995C11.8345 14.9995 11.6717 14.9584 11.526 14.88L0 8.674V18C0 19.0609 0.421427 20.0783 1.17157 20.8284C1.92172 21.5786 2.93913 22 4 22H20C21.0609 22 22.0783 21.5786 22.8284 20.8284C23.5786 20.0783 24 19.0609 24 18V8.674Z" fill={color} />
         </mask>
@@ -430,8 +431,8 @@ export const InboxIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const ExploreIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ExploreIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_623_10132)">
             <mask id="mask0_623_10132" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
                 <path d="M13.5 12C13.5 12.8297 12.8297 13.5 12 13.5C11.1703 13.5 10.5 12.8297 10.5 12C10.5 11.1703 11.1703 10.5 12 10.5C12.8297 10.5 13.5 11.1703 13.5 12ZM0 12C0 5.37188 5.37188 0 12 0C18.6281 0 24 5.37188 24 12C24 18.6281 18.6281 24 12 24C5.37188 24 0 18.6281 0 12ZM15.2391 14.3766L17.8406 7.6125C18.1922 6.66094 17.2969 5.80781 16.3875 6.15937L9.62344 8.76094C9.225 8.91094 8.91094 9.225 8.76094 9.62344L6.15937 16.3875C5.80781 17.2969 6.66094 18.1922 7.6125 17.8406L14.3766 15.2391C14.775 15.0891 15.0891 14.775 15.2391 14.3766Z" fill="black" />
@@ -448,8 +449,8 @@ export const ExploreIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const StoreIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const StoreIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10134" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="22">
             <path d="M2.84846 4.15586H21.1515C21.8706 4.15586 22.4589 3.56755 22.4589 2.8485C22.4589 2.12945 21.8706 1.54114 21.1515 1.54114H2.84846C2.12941 1.54114 1.5411 2.12945 1.5411 2.8485C1.5411 3.56755 2.12941 4.15586 2.84846 4.15586ZM22.6681 6.50912C22.5504 5.90773 22.0144 5.46323 21.3869 5.46323H2.61314C1.9856 5.46323 1.44958 5.90773 1.33192 6.50912L0.0245582 13.0459C-0.132325 13.8565 0.482135 14.6148 1.30577 14.6148H1.5411V21.1516C1.5411 21.8706 2.12941 22.4589 2.84846 22.4589H13.3074C14.0264 22.4589 14.6147 21.8706 14.6147 21.1516V14.6148H19.8442V21.1516C19.8442 21.8706 20.4325 22.4589 21.1515 22.4589C21.8706 22.4589 22.4589 21.8706 22.4589 21.1516V14.6148H22.6942C23.5179 14.6148 24.1323 13.8565 23.9754 13.0459L22.6681 6.50912ZM12 19.8442H4.15582V14.6148H12V19.8442Z" fill="black" />
         </mask>
@@ -459,8 +460,8 @@ export const StoreIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const FilterIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const FilterIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10140" maskUnits="userSpaceOnUse" x="2" y="3" width="20" height="19">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M2 4.49994C2 4.10211 2.15051 3.72058 2.41842 3.43928C2.68633 3.15797 3.04969 2.99994 3.42857 2.99994H20.5714C20.9503 2.99994 21.3137 3.15797 21.5816 3.43928C21.8495 3.72058 22 4.10211 22 4.49994C22 4.89776 21.8495 5.27929 21.5816 5.5606C21.3137 5.8419 20.9503 5.99994 20.5714 5.99994H3.42857C3.04969 5.99994 2.68633 5.8419 2.41842 5.5606C2.15051 5.27929 2 4.89776 2 4.49994ZM5.14792 11.9999C5.14792 11.6021 5.29843 11.2206 5.56634 10.9393C5.83425 10.658 6.19762 10.4999 6.5765 10.4999H17.493C17.8719 10.4999 18.2352 10.658 18.5031 10.9393C18.771 11.2206 18.9215 11.6021 18.9215 11.9999C18.9215 12.3978 18.771 12.7793 18.5031 13.0606C18.2352 13.3419 17.8719 13.4999 17.493 13.4999H6.5765C6.19762 13.4999 5.83425 13.3419 5.56634 13.0606C5.29843 12.7793 5.14792 12.3978 5.14792 11.9999ZM8.81964 19.6983C8.81964 19.3004 8.97015 18.9189 9.23806 18.6376C9.50597 18.3563 9.86933 18.1983 10.2482 18.1983H13.8241C14.2029 18.1983 14.5663 18.3563 14.8342 18.6376C15.1021 18.9189 15.2526 19.3004 15.2526 19.6983C15.2526 20.0961 15.1021 20.4776 14.8342 20.7589C14.5663 21.0402 14.2029 21.1983 13.8241 21.1983H10.2482C9.86933 21.1983 9.50597 21.0402 9.23806 20.7589C8.97015 20.4776 8.81964 20.0961 8.81964 19.6983Z" fill={color} />
         </mask>
@@ -470,8 +471,8 @@ export const FilterIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const SortIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SortIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10139" maskUnits="userSpaceOnUse" x="0" y="1" width="24" height="22">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M5.25643 2.07507C5.73321 1.64164 6.46134 1.64164 6.93812 2.07507L11.3381 6.07508C11.8489 6.53946 11.8866 7.33002 11.4222 7.84084C10.9578 8.35166 10.1673 8.38931 9.65643 7.92493L7.34727 5.82569V21C7.34727 21.6904 6.78763 22.25 6.09727 22.25C5.40692 22.25 4.84727 21.6904 4.84727 21V5.82569L2.53812 7.92493C2.02729 8.38931 1.23673 8.35166 0.772349 7.84084C0.307966 7.33002 0.345611 6.53946 0.856433 6.07508L5.25643 2.07507ZM17.9027 1.75C18.5931 1.75 19.1527 2.30964 19.1527 3V18.1743L21.4619 16.0751C21.9727 15.6107 22.7633 15.6483 23.2277 16.1592C23.6921 16.67 23.6544 17.4605 23.1436 17.9249L18.7436 21.9249C18.2668 22.3584 17.5387 22.3584 17.0619 21.9249L12.6619 17.9249C12.1511 17.4605 12.1134 16.67 12.5778 16.1592C13.0422 15.6483 13.8328 15.6107 14.3436 16.0751L16.6527 18.1743V3C16.6527 2.30964 17.2124 1.75 17.9027 1.75Z" fill={color} />
         </mask>
@@ -481,8 +482,8 @@ export const SortIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const CameraIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const CameraIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10127" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="23">
             <path d="M12 8.85675C9.9675 8.85675 8.25 10.5743 8.25 12.6068C8.25 14.6393 9.9675 16.3568 12 16.3568C14.0325 16.3568 15.75 14.6393 15.75 12.6068C15.75 10.5743 14.0325 8.85675 12 8.85675Z" fill={color} />
             <path d="M21.6 4.20675H18.4968L15.2484 0.958352C15.1372 0.846701 15.0049 0.758155 14.8593 0.697813C14.7137 0.637471 14.5576 0.606523 14.4 0.606752H9.6C9.44239 0.606523 9.28629 0.637471 9.14068 0.697813C8.99508 0.758155 8.86285 0.846701 8.7516 0.958352L5.5032 4.20675H2.4C1.0764 4.20675 0 5.28315 0 6.60675V19.8068C0 21.1304 1.0764 22.2068 2.4 22.2068H21.6C22.9236 22.2068 24 21.1304 24 19.8068V6.60675C24 5.28315 22.9236 4.20675 21.6 4.20675ZM12 18.6068C8.748 18.6068 6 15.8588 6 12.6068C6 9.35475 8.748 6.60675 12 6.60675C15.252 6.60675 18 9.35475 18 12.6068C18 15.8588 15.252 18.6068 12 18.6068Z" fill={color} />
@@ -493,8 +494,8 @@ export const CameraIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const EnergyIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const EnergyIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_623_10141)">
             <mask id="mask0_623_10141" maskUnits="userSpaceOnUse" x="3" y="0" width="18" height="25">
                 <path fill-rule="evenodd" clip-rule="evenodd" d="M13.5601 0.0604643C13.8038 0.145593 14.0166 0.314856 14.1676 0.543638C14.3187 0.772419 14.4002 1.04879 14.4001 1.33255V7.99967H19.2001C19.4196 7.99956 19.635 8.06635 19.8227 8.19278C20.0104 8.3192 20.1633 8.50042 20.2648 8.7167C20.3662 8.93299 20.4124 9.17605 20.3982 9.41945C20.3839 9.66284 20.3099 9.89724 20.1841 10.0971L11.7841 23.4314C11.6379 23.6641 11.4287 23.8389 11.187 23.9304C10.9452 24.0219 10.6834 24.0253 10.4398 23.94C10.1961 23.8548 9.98335 23.6854 9.83233 23.4565C9.68132 23.2276 9.59998 22.9511 9.60014 22.6673V16.0002H4.80014C4.58064 16.0003 4.36532 15.9335 4.1776 15.8071C3.98989 15.6807 3.83698 15.4994 3.73551 15.2832C3.63405 15.0669 3.58791 14.8238 3.60213 14.5804C3.61635 14.337 3.69037 14.1026 3.81614 13.9027L12.2161 0.568498C12.3626 0.336199 12.5718 0.161821 12.8135 0.0706998C13.0552 -0.0204214 13.3167 -0.0235397 13.5601 0.0617978V0.0604643Z" fill={color} />
@@ -511,8 +512,8 @@ export const EnergyIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const LinkedInIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const LinkedInIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <mask id="mask0_623_10142" maskUnits="userSpaceOnUse" x="1" y="0" width="22" height="22">
             <path d="M5.99472 22V7.15664H1.27919V22H5.99472ZM3.63757 5.12881C5.28196 5.12881 6.30551 3.98901 6.30551 2.56465C6.27487 1.10816 5.28202 0 3.66877 0C2.05578 0 1.00098 1.10818 1.00098 2.56465C1.00098 3.98908 2.02428 5.12881 3.60678 5.12881H3.63757ZM8.60476 22H13.3203V13.7107C13.3203 13.2671 13.3509 12.8239 13.4755 12.5068C13.8164 11.6205 14.5922 10.7024 15.8949 10.7024C17.6012 10.7024 18.2839 12.0636 18.2839 14.059V21.9999H22.9991V13.4888C22.9991 8.92955 20.6727 6.80816 17.5702 6.80816C15.0263 6.80816 13.9094 8.29584 13.2889 9.30909H13.3204V7.15633H8.60486C8.66675 8.54915 8.60476 22 8.60476 22Z" fill="black" />
         </mask>
@@ -522,76 +523,153 @@ export const LinkedInIcon = ({ color = colors.accent.primary }) => (
     </svg>
 );
 
-export const HomeIcon = ({ color = colors.accent.primary }) => (
-    <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const HomeIcon = ({ color = colors.accent.primary, size = 29 }) => (
+    <svg width={size} height={size} viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M4.83325 25.375V10.875L14.4999 3.625L24.1666 10.875V25.375H16.9166V16.9167H12.0833V25.375H4.83325Z" fill={color} />
     </svg>
 );
 
-export const ArrowGrowthIcon = ({ color = colors.accent.primary }) => (
-    <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const ArrowGrowthIcon = ({ color = colors.accent.primary, size = 29 }) => (
+    <svg width={size} height={size} viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M20.5417 4.83335C20.2212 4.83335 19.9139 4.70605 19.6872 4.47944C19.4606 4.25283 19.3333 3.94549 19.3333 3.62502C19.3333 3.30455 19.4606 2.99721 19.6872 2.7706C19.9139 2.54399 20.2212 2.41669 20.5417 2.41669H25.375C25.6955 2.41669 26.0028 2.54399 26.2294 2.7706C26.456 2.99721 26.5833 3.30455 26.5833 3.62502V8.45835C26.5833 8.77882 26.456 9.08617 26.2294 9.31277C26.0028 9.53938 25.6955 9.66669 25.375 9.66669C25.0545 9.66669 24.7472 9.53938 24.5206 9.31277C24.294 9.08617 24.1667 8.77882 24.1667 8.45835V6.54194L17.1668 13.5418C16.9402 13.7683 16.6329 13.8956 16.3125 13.8956C15.9921 13.8956 15.6848 13.7683 15.4582 13.5418L12.0833 10.1669L5.68762 16.5626C5.45973 16.7828 5.1545 16.9045 4.83768 16.9018C4.52086 16.899 4.2178 16.772 3.99376 16.5479C3.76973 16.3239 3.64265 16.0208 3.63989 15.704C3.63714 15.3872 3.75893 15.082 3.97904 14.8541L11.229 7.60406C11.4556 7.37753 11.7629 7.25028 12.0833 7.25028C12.4037 7.25028 12.711 7.37753 12.9376 7.60406L16.3125 10.9789L22.4581 4.83335H20.5417ZM6.04167 21.75V25.375C6.04167 25.6955 5.91436 26.0028 5.68775 26.2294C5.46115 26.456 5.1538 26.5834 4.83333 26.5834C4.51286 26.5834 4.20552 26.456 3.97891 26.2294C3.75231 26.0028 3.625 25.6955 3.625 25.375V21.75C3.625 21.4295 3.75231 21.1222 3.97891 20.8956C4.20552 20.669 4.51286 20.5417 4.83333 20.5417C5.1538 20.5417 5.46115 20.669 5.68775 20.8956C5.91436 21.1222 6.04167 21.4295 6.04167 21.75ZM12.0833 16.9167C12.0833 16.5962 11.956 16.2889 11.7294 16.0623C11.5028 15.8357 11.1955 15.7084 10.875 15.7084C10.5545 15.7084 10.2472 15.8357 10.0206 16.0623C9.79397 16.2889 9.66667 16.5962 9.66667 16.9167V25.375C9.66667 25.6955 9.79397 26.0028 10.0206 26.2294C10.2472 26.456 10.5545 26.5834 10.875 26.5834C11.1955 26.5834 11.5028 26.456 11.7294 26.2294C11.956 26.0028 12.0833 25.6955 12.0833 25.375V16.9167ZM16.9167 18.125C17.2371 18.125 17.5445 18.2523 17.7711 18.4789C17.9977 18.7055 18.125 19.0129 18.125 19.3334V25.375C18.125 25.6955 17.9977 26.0028 17.7711 26.2294C17.5445 26.456 17.2371 26.5834 16.9167 26.5834C16.5962 26.5834 16.2889 26.456 16.0622 26.2294C15.8356 26.0028 15.7083 25.6955 15.7083 25.375V19.3334C15.7083 19.0129 15.8356 18.7055 16.0622 18.4789C16.2889 18.2523 16.5962 18.125 16.9167 18.125ZM24.1667 13.2917C24.1667 12.9712 24.0394 12.6639 23.8128 12.4373C23.5861 12.2107 23.2788 12.0834 22.9583 12.0834C22.6379 12.0834 22.3305 12.2107 22.1039 12.4373C21.8773 12.6639 21.75 12.9712 21.75 13.2917V25.375C21.75 25.6955 21.8773 26.0028 22.1039 26.2294C22.3305 26.456 22.6379 26.5834 22.9583 26.5834C23.2788 26.5834 23.5861 26.456 23.8128 26.2294C24.0394 26.0028 24.1667 25.6955 24.1667 25.375V13.2917Z" fill={color} />
     </svg>
 );
 
-export const RibbonStarIcon = ({ color = colors.accent.primary }) => (
-    <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const RibbonStarIcon = ({ color = colors.accent.primary, size = 29 }) => (
+    <svg width={size} height={size} viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M4.18074 18.2579C4.15012 18.2163 4.11005 18.1825 4.06384 18.1594C4.01762 18.1363 3.96657 18.1245 3.9149 18.125C3.86263 18.1269 3.81176 18.1425 3.76728 18.17C3.7228 18.1975 3.68623 18.2361 3.66115 18.2821L0.761155 23.2846C0.651918 23.4799 0.599068 23.7017 0.608495 23.9253C0.617921 24.1489 0.689255 24.3654 0.814544 24.5509C0.939833 24.7363 1.11415 24.8833 1.31808 24.9755C1.522 25.0676 1.74752 25.1014 1.96949 25.0729L4.8574 24.5896L5.86032 27.3566C5.93963 27.5711 6.07817 27.7587 6.25985 27.8976C6.44154 28.0365 6.6589 28.1209 6.88668 28.1412C7.11446 28.1614 7.34331 28.1166 7.54664 28.012C7.74997 27.9073 7.91943 27.7471 8.03532 27.55L10.452 23.5141C10.4731 23.4752 10.4842 23.4316 10.4842 23.3873C10.4842 23.3429 10.4731 23.2993 10.452 23.2604C10.4369 23.2187 10.4129 23.1809 10.3815 23.1496C10.3502 23.1183 10.3124 23.0942 10.2707 23.0791C7.77501 22.1689 5.63933 20.4782 4.18074 18.2579ZM28.2387 23.2846L25.3749 18.2458C25.3492 18.2013 25.3122 18.1645 25.2676 18.139C25.223 18.1135 25.1725 18.1003 25.1212 18.1008C25.071 18.0991 25.0212 18.1104 24.9767 18.1337C24.9322 18.157 24.8946 18.1915 24.8674 18.2337C23.3963 20.4599 21.2486 22.1543 18.7412 23.0671C18.6593 23.1014 18.5942 23.1665 18.5599 23.2483C18.5388 23.2872 18.5277 23.3309 18.5277 23.3752C18.5277 23.4195 18.5388 23.4631 18.5599 23.5021L20.9766 27.5621C21.0935 27.7589 21.2638 27.9184 21.4679 28.0222C21.6719 28.1259 21.9012 28.1695 22.1291 28.148C22.357 28.1265 22.5741 28.0407 22.7551 27.9006C22.9361 27.7605 23.0736 27.5718 23.1516 27.3566L24.1545 24.5896L27.0424 25.0729C27.2701 25.1147 27.5051 25.0903 27.7193 25.0025C27.9335 24.9147 28.118 24.7671 28.2507 24.5775C28.3714 24.3829 28.4343 24.1582 28.4322 23.9293C28.43 23.7004 28.3629 23.4768 28.2387 23.2846ZM25.0487 11.4308C25.0486 9.33865 24.4279 7.29353 23.2651 5.5543C22.1023 3.81508 20.4496 2.45994 18.5162 1.66041C16.5829 0.860888 14.4558 0.652925 12.4042 1.06285C10.3526 1.47277 8.46869 2.48214 6.99101 3.96321C5.51333 5.44428 4.50826 7.33045 4.10304 9.38298C3.69781 11.4355 3.91064 13.5621 4.71459 15.4937C5.51854 17.4252 6.87745 19.0748 8.61934 20.2336C10.3612 21.3925 12.4078 22.0085 14.4999 22.0037C17.2998 21.9973 19.9829 20.8806 21.9605 18.8985C23.9381 16.9163 25.0487 14.2307 25.0487 11.4308ZM18.7049 15.5633C18.7663 15.7025 18.7816 15.8578 18.7484 16.0063C18.7153 16.1548 18.6355 16.2888 18.5207 16.3887C18.406 16.4886 18.2622 16.5492 18.1106 16.5616C17.9589 16.574 17.8073 16.5375 17.6778 16.4575L14.6328 14.7416C14.5859 14.7182 14.5342 14.7061 14.4818 14.7061C14.4294 14.7061 14.3776 14.7182 14.3307 14.7416L11.2857 16.4575C11.1563 16.5375 11.0047 16.574 10.853 16.5616C10.7013 16.5492 10.5576 16.4886 10.4428 16.3887C10.328 16.2888 10.2483 16.1548 10.2151 16.0063C10.182 15.8578 10.1972 15.7025 10.2587 15.5633L11.467 12.7116C11.491 12.6546 11.4969 12.5916 11.484 12.5311C11.471 12.4706 11.4398 12.4155 11.3945 12.3733L9.19532 10.1741C9.08032 10.0846 8.9973 9.96036 8.9586 9.81985C8.9199 9.67934 8.92761 9.5301 8.98056 9.39432C9.03351 9.25854 9.12889 9.14349 9.25249 9.06628C9.3761 8.98907 9.52133 8.95383 9.66657 8.9658H12.2282C12.2859 8.96707 12.3427 8.95181 12.3919 8.92183C12.4412 8.89186 12.4808 8.84842 12.5062 8.79664L13.8353 6.04164C13.8988 5.92569 13.9924 5.82896 14.1061 5.76158C14.2198 5.6942 14.3496 5.65865 14.4818 5.65865C14.614 5.65865 14.7437 5.6942 14.8575 5.76158C14.9712 5.82896 15.0647 5.92569 15.1282 6.04164L16.4574 8.78455C16.4807 8.83537 16.5182 8.87838 16.5653 8.90839C16.6125 8.9384 16.6673 8.95415 16.7232 8.95372H19.3332C19.4796 8.93865 19.6268 8.97167 19.7527 9.04778C19.8786 9.12389 19.9762 9.23895 20.0308 9.37552C20.0855 9.51209 20.0941 9.66275 20.0554 9.80467C20.0168 9.94659 19.9329 10.0721 19.8166 10.1621L17.5207 12.3733C17.4789 12.4177 17.4509 12.4734 17.4402 12.5335C17.4294 12.5936 17.4364 12.6555 17.4603 12.7116L18.7049 15.5633Z" fill={color} />
     </svg>
 );
 
-export const BellNotificationIcon = ({ color = colors.accent.primary }) => (
-    <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const BellNotificationIcon = ({ color = colors.accent.primary, size = 23 }) => (
+    <svg width={size} height={size} viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path fill-rule="evenodd" clip-rule="evenodd" d="M14.1372 1.83427C13.6003 2.57326 13.2747 3.44449 13.1953 4.3545C13.1159 5.2645 13.2858 6.17895 13.6867 6.99974C14.0876 7.82054 14.7043 8.5167 15.4709 9.01356C16.2374 9.51042 17.1247 9.78922 18.0376 9.82006V9.8306C18.052 10.0204 18.0664 10.2149 18.0856 10.4027C18.3127 12.5561 18.8302 14.0348 19.3276 15.0056C19.6582 15.6525 19.9831 16.0818 20.2131 16.3415C20.314 16.456 20.4229 16.5633 20.5389 16.6626L20.5485 16.6683C20.6714 16.7576 20.763 16.8835 20.8099 17.028C20.8568 17.1725 20.8568 17.3282 20.8097 17.4726C20.7627 17.6171 20.671 17.7429 20.548 17.8321C20.425 17.9212 20.2768 17.9691 20.1249 17.9688H2.87488C2.72328 17.9686 2.57561 17.9205 2.453 17.8313C2.33039 17.7421 2.23911 17.6165 2.19222 17.4723C2.14533 17.3281 2.14523 17.1728 2.19194 17.0286C2.23864 16.8844 2.32976 16.7586 2.45226 16.6693L2.45992 16.6626L2.52126 16.6108C2.57876 16.5591 2.67172 16.4719 2.78672 16.3415C3.01672 16.0828 3.34159 15.6534 3.67222 15.0066C4.33347 13.7138 5.03113 11.5288 5.03113 8.05002C5.03113 6.2474 5.70197 4.50994 6.90947 3.22194C8.11888 1.93202 9.76913 1.19794 11.4999 1.19794C11.8666 1.19794 12.2285 1.2302 12.5857 1.29473C12.8138 1.33594 13.5613 1.56881 14.1372 1.83427Z" fill="white" />
         <path fill-rule="evenodd" clip-rule="evenodd" d="M14.6145 4.79169C14.6145 3.83857 14.9931 2.92448 15.6671 2.25052C16.341 1.57656 17.2551 1.19794 18.2083 1.19794C19.1614 1.19794 20.0755 1.57656 20.7494 2.25052C21.4234 2.92448 21.802 3.83857 21.802 4.79169C21.802 5.74481 21.4234 6.65889 20.7494 7.33285C20.0755 8.00681 19.1614 8.38544 18.2083 8.38544C17.2551 8.38544 16.341 8.00681 15.6671 7.33285C14.9931 6.65889 14.6145 5.74481 14.6145 4.79169Z" fill={color} />
         <path d="M10.1715 18.6667C10.0779 18.6792 9.98769 18.7099 9.90602 18.7573C9.82421 18.8046 9.75254 18.8676 9.6951 18.9426C9.63766 19.0177 9.59559 19.1033 9.57129 19.1946C9.54699 19.286 9.54093 19.3812 9.55348 19.4748C9.56602 19.5685 9.59692 19.6588 9.64439 19.7405C9.87603 20.14 10.2086 20.4716 10.6087 20.7021C11.0088 20.9326 11.4625 21.054 11.9243 21.054C12.386 21.054 12.8397 20.9326 13.2398 20.7021C13.64 20.4716 13.9725 20.14 14.2041 19.7405C14.2515 19.6588 14.2824 19.5686 14.2949 19.475C14.3074 19.3814 14.3014 19.2863 14.2771 19.195C14.2529 19.1038 14.2109 19.0182 14.1535 18.9432C14.0962 18.8681 14.0247 18.8051 13.943 18.7577C13.8613 18.7104 13.7711 18.6795 13.6775 18.667C13.5839 18.6545 13.4888 18.6605 13.3975 18.6848C13.3063 18.709 13.2207 18.751 13.1456 18.8083C13.0706 18.8657 13.0076 18.9372 12.9602 19.0189C12.8549 19.2003 12.7038 19.3509 12.522 19.4555C12.3402 19.5602 12.1341 19.6153 11.9243 19.6153C11.7145 19.6153 11.5084 19.5602 11.3266 19.4555C11.1448 19.3509 10.9936 19.2003 10.8883 19.0189C10.841 18.9372 10.7781 18.8656 10.7031 18.8083C10.6281 18.7509 10.5426 18.7089 10.4514 18.6846C10.3601 18.6603 10.265 18.6542 10.1715 18.6667Z" fill="white" />
     </svg>
 );
 
-export const MoneySquareIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const MoneySquareIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path fill-rule="evenodd" clip-rule="evenodd" d="M3.6 2.25C3.24196 2.25 2.89858 2.39223 2.64541 2.64541C2.39223 2.89858 2.25 3.24196 2.25 3.6V20.4C2.25 21.146 2.854 21.75 3.6 21.75H20.4C20.5773 21.75 20.7528 21.7151 20.9166 21.6472C21.0804 21.5794 21.2292 21.48 21.3546 21.3546C21.48 21.2292 21.5794 21.0804 21.6472 20.9166C21.7151 20.7528 21.75 20.5773 21.75 20.4V3.6C21.75 3.42272 21.7151 3.24717 21.6472 3.08338C21.5794 2.91959 21.48 2.77076 21.3546 2.64541C21.2292 2.52005 21.0804 2.42061 20.9166 2.35276C20.7528 2.28492 20.5773 2.25 20.4 2.25H3.6ZM12.75 5.5C12.75 5.30109 12.671 5.11032 12.5303 4.96967C12.3897 4.82902 12.1989 4.75 12 4.75C11.8011 4.75 11.6103 4.82902 11.4697 4.96967C11.329 5.11032 11.25 5.30109 11.25 5.5V6.603C10.735 6.68 10.23 6.858 9.803 7.182C9.13 7.692 8.75 8.483 8.75 9.5C8.75 9.996 8.864 10.4347 9.092 10.816C9.317 11.192 9.626 11.469 9.957 11.68C10.569 12.07 11.35 12.282 11.996 12.458L12.053 12.474C12.772 12.67 13.337 12.831 13.738 13.086C13.923 13.204 14.043 13.325 14.12 13.453C14.193 13.576 14.25 13.745 14.25 14C14.25 14.61 14.005 14.992 13.646 15.243C13.256 15.516 12.681 15.665 12.026 15.642C11.026 15.605 10.071 15.178 9.6 14.55C9.54091 14.4712 9.46687 14.4048 9.38212 14.3546C9.29737 14.3045 9.20357 14.2715 9.10607 14.2575C9.00856 14.2436 8.90927 14.249 8.81386 14.2735C8.71845 14.2979 8.62879 14.3409 8.55 14.4C8.47121 14.4591 8.40482 14.5331 8.35464 14.6179C8.30446 14.7026 8.27147 14.7964 8.25754 14.8939C8.24361 14.9914 8.24902 15.0907 8.27347 15.1861C8.29791 15.2815 8.3409 15.3712 8.4 15.45C9.07 16.343 10.157 16.875 11.25 17.065V18.5C11.25 18.6989 11.329 18.8897 11.4697 19.0303C11.6103 19.171 11.8011 19.25 12 19.25C12.1989 19.25 12.3897 19.171 12.5303 19.0303C12.671 18.8897 12.75 18.6989 12.75 18.5V17.109C13.378 17.034 13.992 16.833 14.506 16.472C15.263 15.942 15.75 15.102 15.75 14C15.75 13.504 15.636 13.0653 15.408 12.684C15.1924 12.3313 14.8959 12.0352 14.543 11.82C13.931 11.43 13.15 11.218 12.504 11.042L12.447 11.026C11.728 10.83 11.163 10.669 10.762 10.414C10.6067 10.3246 10.4755 10.1986 10.38 10.047C10.2868 9.88025 10.2418 9.69086 10.25 9.5C10.25 8.886 10.46 8.565 10.708 8.378C10.988 8.166 11.424 8.043 11.98 8.058C12.929 8.084 13.941 8.502 14.47 9.03C14.5387 9.10369 14.6215 9.16279 14.7135 9.20378C14.8055 9.24477 14.9048 9.26682 15.0055 9.26859C15.1062 9.27037 15.2062 9.25184 15.2996 9.21412C15.393 9.1764 15.4778 9.12026 15.549 9.04904C15.6203 8.97782 15.6764 8.89299 15.7141 8.7996C15.7518 8.70621 15.7704 8.60618 15.7686 8.50548C15.7668 8.40478 15.7448 8.30546 15.7038 8.21346C15.6628 8.12146 15.6037 8.03866 15.53 7.97C14.848 7.287 13.799 6.807 12.75 6.63V5.5Z" fill="#38383A" />
     </svg>
 );
 
-export const MusicFilledIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const MusicFilledIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M20 2.91302V18C19.9997 18.6368 19.7967 19.2569 19.4206 19.7707C19.0444 20.2845 18.5145 20.6652 17.9076 20.8579C17.3007 21.0505 16.6482 21.045 16.0446 20.8423C15.441 20.6395 14.9176 20.2499 14.5501 19.7299C14.1826 19.2099 13.9901 18.5864 14.0004 17.9497C14.0107 17.313 14.2234 16.6962 14.6076 16.1884C14.9918 15.6806 15.5276 15.3082 16.1375 15.1251C16.7473 14.942 17.3997 14.9578 18 15.17V8.08803L8 8.92002V19C7.99967 19.6368 7.79673 20.2569 7.42057 20.7707C7.0444 21.2845 6.51451 21.6652 5.90759 21.8579C5.30067 22.0505 4.64819 22.045 4.04459 21.8423C3.44098 21.6395 2.91755 21.2499 2.55006 20.7299C2.18256 20.2099 1.99005 19.5864 2.0004 18.9497C2.01074 18.313 2.2234 17.6962 2.60759 17.1884C2.99179 16.6806 3.52759 16.3082 4.13747 16.1251C4.74735 15.942 5.39966 15.9578 6 16.17V4.08002L20 2.91302Z" fill="#38383A" />
     </svg>
 );
 
-export const SpeedRounded = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const SpeedRounded = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M10.45 15.5C10.8667 15.9167 11.3917 16.1127 12.025 16.088C12.6583 16.0633 13.1167 15.834 13.4 15.4L17.625 9.075C17.775 8.84167 17.7543 8.629 17.563 8.437C17.3717 8.245 17.159 8.22433 16.925 8.375L10.6 12.6C10.1667 12.9 9.92933 13.3543 9.888 13.963C9.84667 14.5717 10.034 15.084 10.45 15.5ZM5.1 20C4.73333 20 4.396 19.9207 4.088 19.762C3.78 19.6033 3.534 19.366 3.35 19.05C2.91667 18.2667 2.58333 17.4543 2.35 16.613C2.11667 15.7717 2 14.9007 2 14C2 12.6167 2.26267 11.3167 2.788 10.1C3.31333 8.88333 4.02567 7.825 4.925 6.925C5.82433 6.025 6.88267 5.31267 8.1 4.788C9.31733 4.26333 10.6173 4.00067 12 4C13.3667 4 14.65 4.25833 15.85 4.775C17.05 5.29167 18.1 5.996 19 6.888C19.9 7.78 20.6167 8.82167 21.15 10.013C21.6833 11.2043 21.9583 12.4833 21.975 13.85C21.9917 14.7667 21.8877 15.6627 21.663 16.538C21.4383 17.4133 21.0923 18.2507 20.625 19.05C20.4417 19.3667 20.196 19.6043 19.888 19.763C19.58 19.9217 19.242 20.0007 18.874 20H5.1Z" fill="#38383A" />
     </svg>
 );
 
-export const BarsProgressIcon = ({ color = colors.accent.primary }) => (
-    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const BarsProgressIcon = ({ color = colors.accent.primary, size = 20 }) => (
+    <svg width={size} height={size} viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M17.5 6.25H12.5V5H17.5V6.25ZM1.875 2.5C0.839844 2.5 0 3.33984 0 4.375V6.875C0 7.91016 0.839844 8.75 1.875 8.75H18.125C19.1602 8.75 20 7.91016 20 6.875V4.375C20 3.33984 19.1602 2.5 18.125 2.5H1.875ZM17.5 13.75V15H7.5V13.75H17.5ZM1.875 11.25C0.839844 11.25 0 12.0898 0 13.125V15.625C0 16.6602 0.839844 17.5 1.875 17.5H18.125C19.1602 17.5 20 16.6602 20 15.625V13.125C20 12.0898 19.1602 11.25 18.125 11.25H1.875Z" fill="#38383A" />
     </svg>
 );
 
-export const StatsBarsIcon = ({ color = colors.accent.primary }) => (
-    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const StatsBarsIcon = ({ color = colors.accent.primary, size = 22 }) => (
+    <svg width={size} height={size} viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M0 17.875H22V20.625H0V17.875ZM2.75 12.375H5.5V16.5H2.75V12.375ZM6.875 6.875H9.625V16.5H6.875V6.875ZM11 11H13.75V16.5H11V11ZM15.125 2.75H17.875V16.5H15.125V2.75Z" fill="#38383A" />
     </svg>
 );
 
-export const FolderWithFilesIcon = ({ color = colors.accent.primary }) => (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const FolderWithFilesIcon = ({ color = colors.accent.primary, size = 24 }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path fill-rule="evenodd" clip-rule="evenodd" d="M2.07 5.258C2 5.626 2 6.068 2 6.95V14C2 17.771 2 19.657 3.172 20.828C4.344 21.999 6.229 22 10 22H14C17.771 22 19.657 22 20.828 20.828C21.999 19.656 22 17.771 22 14V11.798C22 9.166 22 7.849 21.23 6.994C21.1594 6.9151 21.0846 6.83999 21.006 6.769C20.151 6 18.834 6 16.202 6H15.828C14.675 6 14.098 6 13.56 5.847C13.2648 5.7626 12.9802 5.64449 12.712 5.495C12.224 5.224 11.816 4.815 11 4L10.45 3.45C10.176 3.176 10.04 3.04 9.896 2.92C9.27667 2.40664 8.51694 2.09194 7.716 2.017C7.53 2 7.336 2 6.95 2C6.067 2 5.626 2 5.258 2.07C4.46784 2.21922 3.741 2.60314 3.17231 3.17165C2.60361 3.74017 2.21947 4.46789 2.07 5.258ZM16.283 3C16.648 3 16.831 3 16.985 3.02C18.003 3.16 18.813 3.963 18.999 5C18.8467 4.96582 18.6928 4.93879 18.538 4.919C17.898 4.835 17.09 4.835 16.088 4.835H15.754C14.812 4.835 14.454 4.83 14.129 4.734C13.9398 4.678 13.7578 4.59979 13.587 4.501C13.291 4.331 13.035 4.073 12.369 3.383L12 3H16.283ZM13 9.25C12.8011 9.25 12.6103 9.32902 12.4697 9.46967C12.329 9.61032 12.25 9.80109 12.25 10C12.25 10.1989 12.329 10.3897 12.4697 10.5303C12.6103 10.671 12.8011 10.75 13 10.75H18C18.1989 10.75 18.3897 10.671 18.5303 10.5303C18.671 10.3897 18.75 10.1989 18.75 10C18.75 9.80109 18.671 9.61032 18.5303 9.46967C18.3897 9.32902 18.1989 9.25 18 9.25H13Z" fill="#38383A" />
     </svg>
 );
 
-export const PeopleAudienceIcon = ({ color = colors.accent.primary }) => (
-    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const PeopleAudienceIcon = ({ color = colors.accent.primary, size = 20 }) => (
+    <svg width={size} height={size} viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M12.215 5.217C12.215 4.62623 11.9803 4.05966 11.5626 3.64192C11.1448 3.22418 10.5783 2.9895 9.9875 2.9895C9.39673 2.9895 8.83016 3.22418 8.41242 3.64192C7.99468 4.05966 7.76 4.62623 7.76 5.217C7.76 5.80777 7.99468 6.37435 8.41242 6.79208C8.83016 7.20982 9.39673 7.4445 9.9875 7.4445C10.5783 7.4445 11.1448 7.20982 11.5626 6.79208C11.9803 6.37435 12.215 5.80777 12.215 5.217ZM2.515 12H5.505V9.014L5.513 8.834C5.539 8.537 5.631 8.259 5.773 8.014H3.016L2.899 8.021C2.65575 8.04966 2.43147 8.16659 2.26872 8.34963C2.10596 8.53266 2.01603 8.76907 2.016 9.014V11.5C2.016 11.6326 2.06868 11.7598 2.16245 11.8536C2.25621 11.9473 2.38239 12 2.515 12ZM17.991 11.5C17.991 11.6326 17.9383 11.7598 17.8446 11.8536C17.7508 11.9473 17.6236 12 17.491 12H14.475V9.014L14.469 8.865C14.4467 8.56525 14.3572 8.27438 14.207 8.014H16.991C17.2361 8.01406 17.4726 8.10413 17.6557 8.26709C17.8387 8.43005 17.9556 8.65457 17.984 8.898L17.991 9.014V11.5ZM13.468 8.898C13.4396 8.6544 13.3226 8.42974 13.1393 8.26676C12.956 8.10377 12.7193 8.01382 12.474 8.014H7.506L7.389 8.021C7.14575 8.04966 6.92147 8.16659 6.75872 8.34963C6.59596 8.53266 6.50603 8.76907 6.506 9.014V12H13.475V9.014L13.468 8.898ZM14.976 3.618C15.4834 3.618 15.9699 3.81955 16.3287 4.17831C16.6875 4.53706 16.889 5.02364 16.889 5.531C16.889 6.03836 16.6875 6.52494 16.3287 6.8837C15.9699 7.24245 15.4834 7.444 14.976 7.444C14.4685 7.444 13.9818 7.2424 13.623 6.88355C13.2641 6.5247 13.0625 6.03799 13.0625 5.5305C13.0625 5.02301 13.2641 4.5363 13.623 4.17745C13.9818 3.8186 14.4685 3.618 14.976 3.618ZM6.929 5.53C6.929 5.02264 6.72745 4.53606 6.3687 4.17731C6.00994 3.81855 5.52336 3.617 5.016 3.617C4.50864 3.617 4.02206 3.81855 3.6633 4.17731C3.30455 4.53606 3.103 5.02264 3.103 5.53C3.103 6.03736 3.30455 6.52394 3.6633 6.8827C4.02206 7.24145 4.50864 7.443 5.016 7.443C5.52336 7.443 6.00994 7.24145 6.3687 6.8827C6.72745 6.52394 6.929 6.03736 6.929 5.53ZM2.5 13C2.36739 13 2.24021 13.0527 2.14645 13.1464C2.05268 13.2402 2 13.3674 2 13.5V14.5C2 15.163 2.26339 15.7989 2.73223 16.2678C3.20107 16.7366 3.83696 17 4.5 17H15.5C16.163 17 16.7989 16.7366 17.2678 16.2678C17.7366 15.7989 18 15.163 18 14.5V13.5C18 13.3674 17.9473 13.2402 17.8536 13.1464C17.7598 13.0527 17.6326 13 17.5 13H2.5Z" fill="#38383A" />
     </svg>
 );
 
-export const GiftFilledIcon = ({ color = colors.accent.primary }) => (
-    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+export const GiftFilledIcon = ({ color = colors.accent.primary, size = 32 }) => (
+    <svg width={size} height={size} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M14.6667 18.6667V29.3333H9.33341C8.27255 29.3333 7.25513 28.9119 6.50499 28.1618C5.75484 27.4116 5.33341 26.3942 5.33341 25.3333V20C5.33341 19.6464 5.47389 19.3072 5.72394 19.0572C5.97399 18.8071 6.31313 18.6667 6.66675 18.6667H14.6667ZM25.3334 18.6667C25.687 18.6667 26.0262 18.8071 26.2762 19.0572C26.5263 19.3072 26.6667 19.6464 26.6667 20V25.3333C26.6667 26.3942 26.2453 27.4116 25.4952 28.1618C24.745 28.9119 23.7276 29.3333 22.6667 29.3333H17.3334V18.6667H25.3334ZM22.0001 2.66668C22.7874 2.66651 23.562 2.86556 24.2518 3.2453C24.9415 3.62503 25.5239 4.17311 25.9448 4.8385C26.3658 5.50389 26.6115 6.26496 26.6592 7.05087C26.7068 7.83677 26.5548 8.62196 26.2174 9.33334H26.6667C27.374 9.33334 28.0523 9.61429 28.5524 10.1144C29.0525 10.6145 29.3334 11.2928 29.3334 12V13.3333C29.3334 14.0406 29.0525 14.7189 28.5524 15.219C28.0523 15.7191 27.374 16 26.6667 16H17.3334V9.33334H14.6667V16H5.33341C4.62617 16 3.94789 15.7191 3.4478 15.219C2.9477 14.7189 2.66675 14.0406 2.66675 13.3333V12C2.66675 11.2928 2.9477 10.6145 3.4478 10.1144C3.94789 9.61429 4.62617 9.33334 5.33341 9.33334H5.78275C5.48659 8.70822 5.33311 8.02507 5.33341 7.33334C5.33341 4.75601 7.42275 2.66668 9.97741 2.66668C12.3174 2.62668 14.3934 4.12268 15.8187 6.57868L16.0001 6.90268C17.3774 4.35068 19.4134 2.75068 21.7214 2.66934L22.0001 2.66668ZM10.0001 5.33334C9.46965 5.33334 8.96094 5.54406 8.58587 5.91913C8.21079 6.2942 8.00008 6.80291 8.00008 7.33334C8.00008 7.86378 8.21079 8.37248 8.58587 8.74756C8.96094 9.12263 9.46965 9.33334 10.0001 9.33334H14.1907C13.2027 6.79334 11.5921 5.30668 10.0001 5.33334ZM21.9774 5.33334C20.4041 5.30668 18.7974 6.79468 17.8094 9.33334H22.0001C22.5305 9.33034 23.038 9.11674 23.411 8.73954C23.7839 8.36234 23.9918 7.85244 23.9887 7.32201C23.9857 6.79158 23.7721 6.28406 23.3949 5.91112C23.0177 5.53817 22.5078 5.33034 21.9774 5.33334Z" fill={color} />
     </svg>
 );
+
+const iconMap: Record<string, React.ComponentType<any>> = {
+    'placeholder': PlaceholderIcon,
+    'image': ImageIcon,
+    'play': PlayIcon,
+    'hamburger-menu': HamburgerMenuIcon,
+    'categories': CategoriesIcon,
+    'profile': ProfileIcon,
+    'settings': SettingsIcon,
+    'search': SearchIcon,
+    'arrow-left': ArrowLeftIcon,
+    'chevron-left': ArrowLeftIcon,
+    'arrow-right': ArrowRightIcon,
+    'arrow-down': ArrowDownIcon,
+    'arrow-up': ArrowUpIcon,
+    'close': CloseIcon,
+    'add': AddIcon,
+    'plus': AddIcon,
+    'minus': MinusIcon,
+    'check': CheckIcon,
+    'heart-outlined': HeartOutlinedIcon,
+    'heart-filled': HeartFilledIcon,
+    'star-outlined': StarOutlinedIcon,
+    'star-filled': StarFilledIcon,
+    'eye-visible': EyeVisibleIcon,
+    'eye-invisible': EyeInvisibleIcon,
+    'shopping-bag-outlined': ShoppingBagOutlinedIcon,
+    'shopping-bag-filled': ShoppingBagFilledIcon,
+    'success': SuccessIcon,
+    'info': InfoIcon,
+    'delete': DeleteIcon,
+    'warning': WarningIcon,
+    'send': SendIcon,
+    'edit': EditIcon,
+    'create': CreateIcon,
+    'chat': ChatIcon,
+    'google': GoogleIcon,
+    'facebook': FacebookIcon,
+    'apple': AppleIcon,
+    'inbox': InboxIcon,
+    'explore': ExploreIcon,
+    'store': StoreIcon,
+    'filter': FilterIcon,
+    'sort': SortIcon,
+    'camera': CameraIcon,
+    'energy': EnergyIcon,
+    'linkedin': LinkedInIcon,
+    'home': HomeIcon,
+    'arrow-growth': ArrowGrowthIcon,
+    'ribbon-star': RibbonStarIcon,
+    'bell-notification': BellNotificationIcon,
+    'money-square': MoneySquareIcon,
+    'music-filled': MusicFilledIcon,
+    'speed-rounded': SpeedRounded,
+    'bars-progress': BarsProgressIcon,
+    'stats-bars': StatsBarsIcon,
+    'folder-with-files': FolderWithFilesIcon,
+    'people-audience': PeopleAudienceIcon,
+    'gift-filled': GiftFilledIcon,
+};
+
+type IconProps = {
+    name: string;
+    color?: string;
+    size?: number;
+};
+
+const Icon = ({ name, color, size = 24 }: IconProps) => {
+    const IconComponent = iconMap[name];
+    if (!IconComponent) {
+        console.warn(`Icon "${name}" not found`);
+        return null;
+    }
+    return <IconComponent color={color} size={size} />;
+};
+
+export default Icon;
